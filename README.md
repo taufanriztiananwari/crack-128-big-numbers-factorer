@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-7c7273eb)
-[![rank](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb/taufanriztiananwari/crack-128-big-numbers-factorer/rank.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-7c7273eb)
-[![reward](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb/taufanriztiananwari/crack-128-big-numbers-factorer/reward.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-7c7273eb)
+[![make.fun · u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![rank](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/taufanriztiananwari/crack-128-big-numbers-factorer/rank.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![reward](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/taufanriztiananwari/crack-128-big-numbers-factorer/reward.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
 
 # Crack 128 Big Numbers: Fastest Python Factorer
 
@@ -38,4 +38,5 @@ printf '3\n360\n999999937\n1000000016000000063\n' | python3 -P -s main.py
 ```
 
 (The stdin path is only a local fallback; the grader mounts
-`/input/<id>.in` and closes stdin.)
+`/input/<id>.in` and closes stdin. Badge links above point to the
+competition page and its leaderboard.)
